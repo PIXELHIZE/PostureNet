@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "modelType": "static-mlp",
+  "trained": true,
+  "view": "profile",
+  "featureNames": [
+    "headX",
+    "headY",
+    "headZ",
+    "earX",
+    "earY",
+    "earZ",
+    "faceScale",
+    "pitch",
+    "yaw",
+    "roll",
+    "shoulderTilt",
+    "shoulderScale"
+  ],
+  "labels": [
+    "neutral",
+    "forward"
+  ],
+  "inputName": "features",
+  "outputName": "logits",
+  "inputShape": [
+    null,
+    12
+  ],
+  "inputTransform": "raw-features-normalization-embedded",
+  "featureMean": [
+    2.215745687484741,
+    -1.3919774293899536,
+    -1.5672672986984253,
+    1.3651258945465088,
+    -1.8251277208328247,
+    -0.5891798138618469,
+    1.0,
+    0.47668078541755676,
+    0.0,
+    0.0,
+    0.0,
+    0.14738717675209045
+  ],
+  "featureStd": [
+    0.7683160305023193,
+    0.8493711948394775,
+    5.244778633117676,
+    0.6639432311058044,
+    0.8879485726356506,
+    2.196857213973999,
+    9.999999747378752e-06,
+    0.3057340681552887,
+    9.999999747378752e-06,
+    9.999999747378752e-06,
+    9.999999747378752e-06,
+    0.04421310871839523
+  ],
+  "normalizedClamp": [
+    -10,
+    10
+  ],
+  "featureMask": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "droppedFeatureIndices": [
+    8
+  ],
+  "modelFile": "posture-static.onnx",
+  "createdAt": "2026-11-29T12:22:05.743670+00:00",
+  "selectedEpoch": 28,
+  "architecture": {
+    "name": "StaticPostureMLP",
+    "hiddenSizes": [
+      32,
+      16
+    ],
+    "dropout": 0.1,
+    "parameters": 978
+  }
+}

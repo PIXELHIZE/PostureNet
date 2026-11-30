@@ -1,0 +1,98 @@
+{
+  "dataset": "dontbeturtle_train865",
+  "download": "https://drive.google.com/file/d/122v9ZyRn-MGhrv9pXiplsO0AVZQitiNY/view",
+  "repository": "https://github.com/motlabs/dont-be-turtle",
+  "rows": 865,
+  "labels": {
+    "forward": 494,
+    "sleep": 147,
+    "neutral": 224
+  },
+  "views": {
+    "left": 358,
+    "right": 319,
+    "front": 188
+  },
+  "groups": {
+    "source-number-prefix-10": 35,
+    "source-number-prefix-11": 4,
+    "source-number-prefix-12": 67,
+    "source-number-prefix-13": 176,
+    "source-number-prefix-14": 196,
+    "source-number-prefix-15": 190,
+    "source-number-prefix-29": 1,
+    "source-number-prefix-16": 11,
+    "source-number-prefix-19": 116,
+    "source-number-prefix-21": 8,
+    "source-number-prefix-22": 61
+  },
+  "groupMethod": "Coarse two-digit source numeric-prefix bands, preserved across all labels/views. Related author annotation-tool script computes filename IDs as integer source-folder name plus enumeration index, so IDs are not established timestamps or participant IDs.",
+  "labelsNote": "Filename labels only; normal1/normal3 mapped neutral. sleep retained as source sleep, not proven equivalent to a brief nod. All COCO category_id=1 (keypoint annotation), not three posture classes. Source view names are camera-view labels, not verified equivalent to app facing direction.",
+  "temporalNote": "Static images measure posture classification. Alert timing requires continuous video.",
+  "licenseNote": "Repository Apache-2.0, but external archive has no license/consent/age metadata. No image-specific license inferred.",
+  "ageNote": "No participant ages documented in archive; adult-only status not verified.",
+  "groupEvidence": {
+    "renameScript": "https://github.com/motlabs/dont-be-turtle-pose-annotation-tool/blob/master/utils/rename_train_set_croudworks.py",
+    "formatReference": "https://github.com/motlabs/dont-be-turtle-pose-annotation-tool/blob/master/converter/format_converter_README.md",
+    "approximateNearPairs": 209,
+    "nearPairsCrossingGroups": 0,
+    "exactFileDuplicates": 0,
+    "filesWithExif": 0
+  },
+  "groupLimitation": "These eleven bands are inferred source-number groups, NOT verified people or recording sessions. They keep all 209 detected approximate visual-near pairs together, but do not establish participant-independent evaluation.",
+  "groupLabelCounts": {
+    "source-number-prefix-10": {
+      "forward": 21,
+      "sleep": 6,
+      "neutral": 8
+    },
+    "source-number-prefix-11": {
+      "neutral": 1,
+      "forward": 3
+    },
+    "source-number-prefix-12": {
+      "forward": 37,
+      "neutral": 18,
+      "sleep": 12
+    },
+    "source-number-prefix-13": {
+      "forward": 100,
+      "neutral": 41,
+      "sleep": 35
+    },
+    "source-number-prefix-14": {
+      "forward": 125,
+      "sleep": 33,
+      "neutral": 38
+    },
+    "source-number-prefix-15": {
+      "forward": 113,
+      "neutral": 38,
+      "sleep": 39
+    },
+    "source-number-prefix-29": {
+      "forward": 1
+    },
+    "source-number-prefix-16": {
+      "neutral": 7,
+      "forward": 3,
+      "sleep": 1
+    },
+    "source-number-prefix-19": {
+      "neutral": 50,
+      "forward": 53,
+      "sleep": 13
+    },
+    "source-number-prefix-21": {
+      "forward": 5,
+      "neutral": 2,
+      "sleep": 1
+    },
+    "source-number-prefix-22": {
+      "forward": 33,
+      "sleep": 7,
+      "neutral": 21
+    }
+  },
+  "sha256": "d9e5b820101b22c99d8bac2a44218916431024882997a684fe85941666f38ef0"
+}

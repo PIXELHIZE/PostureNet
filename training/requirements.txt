@@ -1,0 +1,7 @@
+torch>=2.6,<3
+numpy>=1.26,<3
+onnx>=1.17,<2
+onnxruntime>=1.20,<2
+mediapipe==0.10.35
+opencv-contrib-python==5.1.0.95
+Pillow==13.0.0

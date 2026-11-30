@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "modelType": "head-tilt-mlp",
+  "inputKind": "pose",
+  "featureNames": [
+    "noseHeight",
+    "noseOffset",
+    "noseDepth",
+    "earHeight",
+    "earOffset",
+    "earDepth",
+    "sideLength",
+    "farEyeSpan",
+    "hasFarEye"
+  ],
+  "labels": [
+    "other",
+    "down"
+  ],
+  "modelFile": "head-tilt.onnx",
+  "downCutoff": 0.71,
+  "selectedEpoch": 6,
+  "source": "https://doi.org/10.6084/m9.figshare.5142466.v2",
+  "trained": true
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+public/vendor/
+public/models/*.task
+public/vision-worker.js
+training/data/
+training/output/
+training/.venv/
+**/__pycache__/
+*.tsbuildinfo
+public/models/download-manifest.json
+.DS_Store
+
+# Per-image features and reports are generated from the original datasets.
+training/features/
+training/results/*.json
+!training/results/dontbeturtle-source.json
+launcher/dist/
+release/
