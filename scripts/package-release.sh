@@ -13,12 +13,11 @@ notices="$scratch/dist/notices"
 mkdir -p "$notices"
 cp "$(go env GOROOT)/LICENSE" "$notices/go.txt"
 
-for package in react react-dom scheduler; do
+for package in react react-dom scheduler flatbuffers protobufjs long platform; do
   cp "$project/node_modules/$package/LICENSE" "$notices/$package.txt"
 done
 curl -fsSL https://raw.githubusercontent.com/google-ai-edge/mediapipe/master/LICENSE -o "$notices/mediapipe.txt"
-curl -fsSL https://raw.githubusercontent.com/microsoft/onnxruntime/main/LICENSE -o "$notices/onnxruntime.txt"
-curl -fsSL https://raw.githubusercontent.com/microsoft/onnxruntime/main/ThirdPartyNotices.txt -o "$notices/onnxruntime-dependencies.txt"
+cp "$project/launcher/licenses/onnxruntime.txt" "$notices/onnxruntime.txt"
 
 build_launcher() {
   CGO_ENABLED=0 GOOS="$1" GOARCH="$2" go build -trimpath -ldflags="-s -w" -o "$3" "$scratch/main.go"
